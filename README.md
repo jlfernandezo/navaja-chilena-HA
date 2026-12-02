@@ -3,11 +3,11 @@
 **La navaja suiza de Home Assistant para Chile.** Indicadores económicos, Metro, paraderos, sismos, cartelera de cine,
 feriados, efemérides y mucho más, en una sola integración que se instala en un minuto y no necesita claves de API.
 
-[![Añadir a HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Ctuna89&repository=navaja-chilena-HA&category=integration)
+[![Añadir a HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jlfernandezo&repository=navaja-chilena-HA&category=integration)
 
 [![HACS](https://img.shields.io/badge/HACS-personalizado-41BDF5.svg)](https://hacs.xyz)
-[![Última versión](https://img.shields.io/github/v/release/Ctuna89/navaja-chilena-HA?label=versi%C3%B3n)](https://github.com/Ctuna89/navaja-chilena-HA/releases)
-[![Licencia](https://img.shields.io/github/license/Ctuna89/navaja-chilena-HA)](LICENSE)
+[![Última versión](https://img.shields.io/github/v/release/jlfernandezo/navaja-chilena-HA?label=versi%C3%B3n)](https://github.com/jlfernandezo/navaja-chilena-HA/releases)
+[![Licencia](https://img.shields.io/github/license/jlfernandezo/navaja-chilena-HA)](LICENSE)
 
 **Ir a:** [Qué incluye](#todo-lo-que-necesitas-de-chile-en-tu-home-assistant) · [Instalación](#instalación) · [Detalle de cada módulo](#detalle-de-cada-módulo) · [Tarjetas de ejemplo](docs/tarjetas.md) · [Fuentes y créditos](#fuentes-de-datos-y-créditos)
 
@@ -53,7 +53,7 @@ feriados, efemérides y mucho más, en una sola integración que se instala en u
 ### Con HACS (recomendado)
 
 1. Pulsa el botón **Añadir a HACS** de arriba, o en HACS → ⋮ → *Repositorios personalizados* pega
-   `https://github.com/Ctuna89/navaja-chilena-HA` y elige la categoría **Integración**.
+   `https://github.com/jlfernandezo/navaja-chilena-HA` y elige la categoría **Integración**.
 2. Instala **Navaja Chilena** y reinicia Home Assistant.
 3. Ve a *Ajustes → Dispositivos y servicios → Añadir integración* y busca **Navaja Chilena**.
 
@@ -444,7 +444,7 @@ y reiniciar, elimina la integración en *Dispositivos y servicios* y vuelve a a�
 
 ## Contribuir
 
-¿Encontraste un error o tienes una idea? Abre un [issue](https://github.com/Ctuna89/navaja-chilena-HA/issues). Para sumar o corregir un descuento en bencina, edita [`data/bencina.json`](data/bencina.json) (el método está en [`data/README.md`](data/README.md)). Para probar el código:
+¿Encontraste un error o tienes una idea? Abre un [issue](https://github.com/jlfernandezo/navaja-chilena-HA/issues). Para sumar o corregir un descuento en bencina, edita [`data/bencina.json`](data/bencina.json) (el método está en [`data/README.md`](data/README.md)). Para probar el código:
 
 ```bash
 pip install pytest-homeassistant-custom-component

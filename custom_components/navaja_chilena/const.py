@@ -234,7 +234,7 @@ BENEFIT_CATEGORIES: dict[str, str] = {
 }
 
 # Calendario mensual de descuentos en bencina (archivo del repositorio, renovado cada mes)
-FUEL_DISCOUNTS_URL = "https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/data/bencina.json"
+FUEL_DISCOUNTS_URL = "https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/data/bencina.json"
 FUEL_DISCOUNTS_INTERVAL = timedelta(hours=6)
 
 # Red Regional (paraderos de ciudades fuera de Santiago; servicio no oficial de TransApp/DTPR)

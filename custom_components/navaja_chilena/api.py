@@ -56,7 +56,7 @@ from .const import (
 from .const import EV_CONNECTORS, EV_MAX_BYTES, EV_STATUS_MAX_AGE, EV_URL
 
 HEADERS = {   # solo ASCII: algunos servicios (Cloudflare) rechazan caracteres no ASCII en los encabezados
-    "User-Agent": "NavajaChilena/3 (+https://github.com/Ctuna89/navaja-chilena-HA; Home Assistant integration)"
+    "User-Agent": "NavajaChilena/3 (+https://github.com/jlfernandezo/navaja-chilena-HA; Home Assistant integration)"
 }
 VAMOH_HEADERS = {
     "User-Agent": (

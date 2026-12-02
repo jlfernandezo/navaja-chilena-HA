@@ -764,7 +764,7 @@ async def test_benefits_source_down_is_unavailable_not_empty(hass, aioclient_moc
 async def test_fuel_discount_sensor_today_and_stale_month(hass, aioclient_mock, freezer, monkeypatch):
     import json as _json
     from custom_components.navaja_chilena.const import FUEL_DISCOUNTS_URL
-    cal = _json.loads((Path(__file__).parents[1] / "data/bencina.json").read_text())
+    cal = _json.loads((Path(__file__).parent / "fixtures/bencina_2026-11.json").read_text())
     freezer.move_to("2026-11-10 12:00:00-03:00")    # martes
     mock_all(aioclient_mock)
     aioclient_mock.get(FUEL_DISCOUNTS_URL, json=cal)
@@ -1147,7 +1147,7 @@ async def _setup_near(hass, aioclient_mock, extra=None, cinema=True):
     aioclient_mock.get(CINEMARK_URL.format(slug="cinemark-portal-nunoa"), text=CINEMA_HTML)
     aioclient_mock.get(FUEL_URL, json=_json.loads((FIX_DIR / "combustibles_estaciones.json").read_text()))
     aioclient_mock.get(FUEL_BRANDS_URL, json=_json.loads((FIX_DIR / "combustibles_marcas.json").read_text()))
-    aioclient_mock.get(_FD_URL, json=_json.loads((Path(__file__).parents[1] / "data/bencina.json").read_text()))
+    aioclient_mock.get(_FD_URL, json=_json.loads((Path(__file__).parent / "fixtures/bencina_2026-11.json").read_text()))
     data = {"indicators": ["uf"], "metro": False, "near_tracker": TRACKER, "near_radius": "300", **(extra or {})}
     if cinema:
         data["cinema"] = "cinemark-alto-las-condes"
