@@ -11,7 +11,7 @@ por los tuyos (los ids los ves en *Ajustes → Dispositivos y servicios → Nava
 
 ## 💰 Indicadores económicos
 
-![Tarjetas con UF, dólar, euro y UTM](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/indicadores-resumen.png)
+![Tarjetas con UF, dólar, euro y UTM](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/indicadores-resumen.png)
 
 ```yaml
 type: grid
@@ -39,7 +39,7 @@ cards:
 
 Evolución del dólar en el último mes:
 
-![Gráfico del dólar en los últimos 30 días](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/indicadores-grafico.png)
+![Gráfico del dólar en los últimos 30 días](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/indicadores-grafico.png)
 
 ```yaml
 type: statistics-graph
@@ -55,7 +55,7 @@ chart_type: line
 
 Con la fecha del valor (atributo `fecha`):
 
-![Lista de valores del día con su fecha](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/indicadores-detalle.png)
+![Lista de valores del día con su fecha](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/indicadores-detalle.png)
 
 ```yaml
 type: entities
@@ -73,7 +73,7 @@ entities:
 
 ## 📈 Bolsa de Santiago (IPSA)
 
-![Tarjeta del IPSA](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/ipsa-tarjeta.png)
+![Tarjeta del IPSA](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/ipsa-tarjeta.png)
 
 ```yaml
 type: tile
@@ -83,7 +83,7 @@ name: IPSA
 
 Detalle del cierre:
 
-![Detalle del último cierre del IPSA](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/ipsa-detalle.png)
+![Detalle del último cierre del IPSA](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/ipsa-detalle.png)
 
 ```yaml
 type: entities
@@ -109,7 +109,7 @@ entities:
 
 ## 🪙 Criptomonedas
 
-![Bitcoin y Ethereum con su variación de 24 horas](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/criptomonedas.png)
+![Bitcoin y Ethereum con su variación de 24 horas](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/criptomonedas.png)
 
 ```yaml
 type: entities
@@ -135,7 +135,7 @@ entities:
 
 Las siete líneas, con el color de cada una:
 
-![Estado de las siete líneas del Metro](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/metro-lineas.png)
+![Estado de las siete líneas del Metro](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/metro-lineas.png)
 
 *La captura es un ejemplo con un incidente simulado; con datos reales cada estación muestra además su motivo, por ejemplo «Cierre temporal».*
 
@@ -177,7 +177,7 @@ cards:
 
 Resumen con las estaciones afectadas (o el aviso de que el Metro está cerrado):
 
-![Resumen del estado de la red del Metro](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/metro-estado.png)
+![Resumen del estado de la red del Metro](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/metro-estado.png)
 
 *La captura es un ejemplo con un incidente simulado; con datos reales cada estación muestra además su motivo, por ejemplo «Cierre temporal».*
 
@@ -206,7 +206,7 @@ content: |
 
 ## 🚌 Paraderos
 
-![Minutos para el próximo bus por recorrido](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/paradero-detalle.png)
+![Minutos para el próximo bus por recorrido](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/paradero-detalle.png)
 
 ```yaml
 type: markdown
@@ -226,7 +226,7 @@ content: |
 
 Varios paraderos de un vistazo:
 
-![Vista rápida de un paradero](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/paradero-vistazo.png)
+![Vista rápida de un paradero](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/paradero-vistazo.png)
 
 ```yaml
 type: glance
@@ -239,7 +239,7 @@ entities:
 ## 🚍 Paraderos de la Red Regional
 Próximas llegadas a un paradero fuera de Santiago (cambia la ciudad y el código por los tuyos).
 
-![Próximas llegadas a un paradero de la Red Regional en Temuco, con estimación y distancia](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/paraderos-regional.png)
+![Próximas llegadas a un paradero de la Red Regional en Temuco, con estimación y distancia](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/paraderos-regional.png)
 
 ```yaml
 type: markdown
@@ -261,7 +261,7 @@ content: |
 ## 🚆 Tren Limache–Puerto
 Los próximos trenes de un trayecto, con la hora estimada y los que no llegan a tu destino marcados (cambia el sensor por el tuyo):
 
-![Próximos trenes de Villa Alemana a Limache, con un tren que solo llega hasta Sargento Aldea](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/tren-proximos.png)
+![Próximos trenes de Villa Alemana a Limache, con un tren que solo llega hasta Sargento Aldea](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/tren-proximos.png)
 
 ```yaml
 type: markdown
@@ -277,7 +277,7 @@ content: |
 
 Ida y vuelta de un vistazo:
 
-![Próximo tren a Puerto y a Limache](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/tren-ida-vuelta.png)
+![Próximo tren a Puerto y a Limache](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/tren-ida-vuelta.png)
 
 ```yaml
 type: grid
@@ -313,7 +313,7 @@ default_zoom: 6
 
 Último sismo del Centro Sismológico Nacional, en palabras:
 
-![Último sismo del Centro Sismológico Nacional](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/sismo-csn.png)
+![Último sismo del Centro Sismológico Nacional](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/sismo-csn.png)
 
 ```yaml
 type: markdown
@@ -326,7 +326,7 @@ content: |
 
 ## 📅 Feriados
 
-![Próximo feriado y días que faltan](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/feriados-tarjetas.png)
+![Próximo feriado y días que faltan](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/feriados-tarjetas.png)
 
 ```yaml
 type: grid
@@ -345,7 +345,7 @@ cards:
 
 Con el nombre del feriado:
 
-![Nombre del próximo feriado](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/feriados-texto.png)
+![Nombre del próximo feriado](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/feriados-texto.png)
 
 ```yaml
 type: markdown
@@ -358,7 +358,7 @@ content: |
 
 ## 🌫️ Calidad del aire y UV
 
-![Medidores de calidad del aire e índice UV](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/aire-uv.png)
+![Medidores de calidad del aire e índice UV](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/aire-uv.png)
 
 ```yaml
 type: grid
@@ -394,7 +394,7 @@ cards:
 
 ## 💊 Farmacias de turno
 
-![Lista de farmacias de turno](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/farmacias.png)
+![Lista de farmacias de turno](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/farmacias.png)
 
 *Datos de ejemplo.*
 
@@ -419,7 +419,7 @@ content: |
 
 Cartelera de hoy con el póster de cada película (el ejemplo muestra las 6 primeras; quita `[:6]` para verlas todas):
 
-![Cartelera de cine con el póster y los horarios de cada película](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/cine-cartelera.png)
+![Cartelera de cine con el póster y los horarios de cada película](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/cine-cartelera.png)
 
 ```yaml
 type: markdown
@@ -437,7 +437,7 @@ content: |
 
 Próxima función con su póster:
 
-![Póster y hora de la próxima función](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/cine-proxima.png)
+![Póster y hora de la próxima función](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/cine-proxima.png)
 
 ```yaml
 type: markdown
@@ -459,7 +459,7 @@ content: |
 El sensor también entrega el póster de la próxima función como imagen de la entidad, así que las tarjetas que muestran la
 imagen de una entidad (como `tile`) lo usan directamente:
 
-![Tarjeta con el póster de la próxima película como imagen](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/cine-picture.png)
+![Tarjeta con el póster de la próxima película como imagen](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/cine-picture.png)
 
 ```yaml
 type: tile
@@ -471,7 +471,7 @@ vertical: true
 
 Versión corta (texto ya armado por la integración) y próxima función:
 
-![Cartelera de cine en versión corta con la próxima función](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/cine-resumen.png)
+![Cartelera de cine en versión corta con la próxima función](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/cine-resumen.png)
 
 ```yaml
 type: markdown
@@ -513,7 +513,7 @@ content: |
 
 Las de hoy, con su fuente:
 
-![Efemérides chilenas de hoy](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/efemerides-hoy.png)
+![Efemérides chilenas de hoy](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/efemerides-hoy.png)
 
 ```yaml
 type: markdown
@@ -529,7 +529,7 @@ content: |
 
 Próximo día significativo:
 
-![Próximo día significativo](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/efemerides-proximo.png)
+![Próximo día significativo](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/efemerides-proximo.png)
 
 ```yaml
 type: entities
@@ -550,7 +550,7 @@ entities:
 
 ## ✝️ Santoral
 
-![Santo del día](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/santoral.png)
+![Santo del día](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/santoral.png)
 
 ```yaml
 type: markdown
@@ -564,7 +564,7 @@ content: |
 
 Tu equipo: próximo partido, último resultado y posición en la tabla (cambia `colo_colo` por tu equipo):
 
-![Próximo partido, último resultado y posición de Colo Colo](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/futbol-resumen.png)
+![Próximo partido, último resultado y posición de Colo Colo](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/futbol-resumen.png)
 
 ```yaml
 type: grid
@@ -591,7 +591,7 @@ cards:
 
 Más detalle del próximo partido y de la campaña:
 
-![Detalle del próximo partido, la forma reciente y los puntos](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/futbol-detalle.png)
+![Detalle del próximo partido, la forma reciente y los puntos](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/futbol-detalle.png)
 
 ```yaml
 type: entities
@@ -624,7 +624,7 @@ entities:
 
 Los partidos de la próxima fecha de la Primera División:
 
-![Partidos de la próxima fecha con horario y estadio](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/futbol-proxima-fecha.png)
+![Partidos de la próxima fecha con horario y estadio](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/futbol-proxima-fecha.png)
 
 ```yaml
 type: markdown
@@ -641,7 +641,7 @@ content: |
 
 Resultados de la última fecha:
 
-![Resultados de la última fecha](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/futbol-ultima-fecha.png)
+![Resultados de la última fecha](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/futbol-ultima-fecha.png)
 
 ```yaml
 type: markdown
@@ -654,7 +654,7 @@ content: |
 
 Tabla de posiciones (los 8 primeros):
 
-![Tabla de posiciones de la Primera División](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/futbol-tabla.png)
+![Tabla de posiciones de la Primera División](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/futbol-tabla.png)
 
 ```yaml
 type: markdown
@@ -669,7 +669,7 @@ content: |
 
 La Roja:
 
-![Último resultado y próximo partido de La Roja](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/futbol-roja.png)
+![Último resultado y próximo partido de La Roja](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/futbol-roja.png)
 
 ```yaml
 type: markdown
@@ -688,7 +688,7 @@ content: |
 
 La bencina y el diésel más baratos cerca de tu casa, con la marca de la estación:
 
-![Precio de la bencina 93 y el diésel más baratos cerca, con la marca](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/combustibles-resumen.png)
+![Precio de la bencina 93 y el diésel más baratos cerca, con la marca](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/combustibles-resumen.png)
 
 ```yaml
 type: grid
@@ -714,7 +714,7 @@ cards:
 
 Las 5 estaciones más baratas de bencina 93:
 
-![Las cinco estaciones más baratas de bencina 93 con dirección y distancia](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/combustibles-ranking.png)
+![Las cinco estaciones más baratas de bencina 93 con dirección y distancia](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/combustibles-ranking.png)
 
 ```yaml
 type: markdown
@@ -729,7 +729,7 @@ content: |
 
 Precio, promedio de la zona y cuántas estaciones hay:
 
-![Precio, promedio de la zona, estaciones y antigüedad del precio](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/combustibles-detalle.png)
+![Precio, promedio de la zona, estaciones y antigüedad del precio](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/combustibles-detalle.png)
 
 ```yaml
 type: entities
@@ -756,7 +756,7 @@ entities:
 ## 💳 Descuentos de tus tarjetas
 Lista de los descuentos de hoy en una categoría (cambia `comida` por `combustibles`, `salud_y_belleza`, etc.).
 
-![Descuentos de hoy en comida para tus tarjetas, con comercio, tarjeta y enlace](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/descuentos-hoy.png)
+![Descuentos de hoy en comida para tus tarjetas, con comercio, tarjeta y enlace](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/descuentos-hoy.png)
 
 ```yaml
 type: markdown
@@ -796,7 +796,7 @@ actions:
 ## 📰 Noticias por tema
 Titulares de un tema con enlace a la nota (cambia `nacional` por `politica`, `mundo`, `economia`, `deportes`…).
 
-![Titulares nacionales de La Tercera y Cooperativa con enlace a cada nota](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/noticias-nacional.png)
+![Titulares nacionales de La Tercera y Cooperativa con enlace a cada nota](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/noticias-nacional.png)
 
 ```yaml
 type: markdown
@@ -811,7 +811,7 @@ content: |
 
 Los eventos culturales de hoy en tu comuna, con el recinto, si son gratis y el enlace (cambia `santiago` por tu comuna en los ids):
 
-![Eventos culturales de hoy en Santiago con recinto, si son gratis y enlace](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/panoramas-hoy.png)
+![Eventos culturales de hoy en Santiago con recinto, si son gratis y enlace](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/panoramas-hoy.png)
 
 ```yaml
 type: markdown
@@ -828,7 +828,7 @@ content: |
 
 Lo que viene en el Claro Arena, con enlace para comprar entradas:
 
-![Próximos eventos del Claro Arena con fecha, hora y enlace a las entradas](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/panoramas-claro-arena.png)
+![Próximos eventos del Claro Arena con fecha, hora y enlace a las entradas](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/panoramas-claro-arena.png)
 
 ```yaml
 type: markdown
@@ -848,7 +848,7 @@ Requiere activar **«Cerca de ti»** en las opciones (elige tu teléfono y la di
 
 Próxima función cuando pasas cerca de un Cinemark:
 
-![Tarjeta que muestra el Cinemark más cercano y sus próximas funciones](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/cerca-cinemark.png)
+![Tarjeta que muestra el Cinemark más cercano y sus próximas funciones](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/cerca-cinemark.png)
 
 ```yaml
 type: markdown
@@ -869,7 +869,7 @@ content: |
 
 Estación con descuento hoy para tus tarjetas:
 
-![Tarjeta que muestra la estación cercana y el descuento de hoy](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/cerca-estacion.png)
+![Tarjeta que muestra la estación cercana y el descuento de hoy](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/cerca-estacion.png)
 
 ```yaml
 type: markdown
@@ -965,7 +965,7 @@ Requiere activar **«Cargadores eléctricos»** en las opciones: eliges los cone
 
 Cargador libre más cercano a tu casa:
 
-![Tarjeta con el cargador libre más cercano, su distancia, potencia y tarifa](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/cargadores-cercano.png)
+![Tarjeta con el cargador libre más cercano, su distancia, potencia y tarifa](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/cargadores-cercano.png)
 
 ```yaml
 type: markdown
@@ -1016,7 +1016,7 @@ content: |
 
 **Tu auto y Home Assistant conversan.** Con el sensor de batería de tu auto (de la integración de tu marca: Tesla, Kia/Hyundai, BMW, Volkswagen, etc.), «Conviene cargar» se enciende cuando la batería está en o bajo el umbral y hay un punto libre compatible cerca:
 
-![Tarjeta que avisa que conviene cargar según la batería del auto](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/cargadores-conviene.png)
+![Tarjeta que avisa que conviene cargar según la batería del auto](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/cargadores-conviene.png)
 
 ```yaml
 type: markdown
@@ -1101,7 +1101,7 @@ actions:
 
 Restricción de hoy, dígitos restringidos, próxima fecha y mes de revisión técnica:
 
-![Tarjetas con la restricción de hoy, los dígitos, la próxima fecha y el mes de revisión técnica](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/vehiculo-tarjetas.png)
+![Tarjetas con la restricción de hoy, los dígitos, la próxima fecha y el mes de revisión técnica](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/vehiculo-tarjetas.png)
 
 *Ejemplo con fecha simulada: lunes 8 de junio de 2026, dentro de la temporada de restricción (hoy no hay restricción).*
 
@@ -1127,7 +1127,7 @@ cards:
 
 Aviso en palabras:
 
-![Aviso en palabras con la restricción del día y la revisión técnica](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/vehiculo-aviso.png)
+![Aviso en palabras con la restricción del día y la revisión técnica](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/vehiculo-aviso.png)
 
 *Ejemplo con fecha simulada: lunes 8 de junio de 2026, dentro de la temporada de restricción (hoy no hay restricción).*
 
@@ -1151,7 +1151,7 @@ content: |
 
 Si registraste más de un vehículo (el principal y los de *Otros vehículos*), este resumen los junta en una sola tarjeta. Ajusta la lista de nombres y de dispositivos a los tuyos:
 
-![Resumen de tres vehículos con su restricción de hoy, próxima restricción y mes de revisión técnica](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/vehiculos-varios.png)
+![Resumen de tres vehículos con su restricción de hoy, próxima restricción y mes de revisión técnica](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/vehiculos-varios.png)
 
 *Ejemplo con fecha simulada: lunes 8 de junio de 2026, dentro de la temporada de restricción.*
 
@@ -1169,7 +1169,7 @@ content: |
 
 ## ☀️ Resumen del día (todo junto)
 
-![Resumen del día con indicadores, efeméride y los tres titulares principales](https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/docs/img/resumen-del-dia.png)
+![Resumen del día con indicadores, efeméride y los tres titulares principales](https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/docs/img/resumen-del-dia.png)
 
 ```yaml
 type: markdown

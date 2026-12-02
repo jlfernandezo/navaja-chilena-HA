@@ -702,12 +702,12 @@ def test_docs_yaml_images_and_links_are_valid():
     import re
     import yaml
     root = Path(__file__).parents[1]
-    raw_prefix = "https://raw.githubusercontent.com/Ctuna89/navaja-chilena-HA/main/"
+    raw_prefix = "https://raw.githubusercontent.com/jlfernandezo/navaja-chilena-HA/main/"
     for name in ("README.md", "docs/tarjetas.md"):
         text = (root / name).read_text(encoding="utf-8")
         for block in re.findall(r"```yaml\n(.*?)```", text, re.S):
             yaml.safe_load(block)                      # cada ejemplo es YAML válido
-        for url in re.findall(r"\]\((https://raw\.githubusercontent\.com/Ctuna89/navaja-chilena-HA/main/[^)]+)\)", text):
+        for url in re.findall(r"\]\((https://raw\.githubusercontent\.com/jlfernandezo/navaja-chilena-HA/main/[^)]+)\)", text):
             assert (root / url[len(raw_prefix):]).is_file(), f"{name}: falta la imagen {url}"
         for target in re.findall(r"\]\(((?:\.\./|docs/|data/)[^)#]+)", text):
             base = root / "docs" if name.startswith("docs/") else root
@@ -870,7 +870,7 @@ def test_body_snippet_drops_html_and_describes_binary_content():
 
 
 def test_user_agent_is_ascii_and_identifies_the_project():
-    assert api.HEADERS["User-Agent"].isascii() and "NavajaChilena" in api.HEADERS["User-Agent"] and "github.com/Ctuna89/navaja-chilena-HA" in api.HEADERS["User-Agent"]
+    assert api.HEADERS["User-Agent"].isascii() and "NavajaChilena" in api.HEADERS["User-Agent"] and "github.com/jlfernandezo/navaja-chilena-HA" in api.HEADERS["User-Agent"]
 
 
 def test_live_bencina_calendar_is_well_formed():

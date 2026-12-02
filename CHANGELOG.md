@@ -18,7 +18,7 @@ El número de versión vive en `custom_components/navaja_chilena/manifest.json`;
 
 - **Corrección importante**: las respuestas de Cinépolis y del tren de EFE se leían a medias cuando llegaban en varios trozos, y fallaban con «no devolvió JSON». Ahora se leen completas.
 - **Mejor diagnóstico**: cuando un servicio bloquea o responde algo inesperado, el mensaje del registro incluye el código HTTP, el servidor, el identificador de Cloudflare (`cf-ray`) y las primeras palabras de la respuesta, nunca claves.
-- **Identificación solo ASCII**: la integración se identifica como `NavajaChilena/3 (+https://github.com/Ctuna89/navaja-chilena-HA; Home Assistant integration)`, porque algunos servicios rechazan caracteres no ASCII en los encabezados.
+- **Identificación solo ASCII**: la integración se identifica como `NavajaChilena/3 (+https://github.com/jlfernandezo/navaja-chilena-HA; Home Assistant integration)`, porque algunos servicios rechazan caracteres no ASCII en los encabezados.
 
 ## 3.2.1
 
