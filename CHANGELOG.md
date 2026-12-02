@@ -5,6 +5,8 @@ El número de versión vive en `custom_components/navaja_chilena/manifest.json`;
 
 ## Sin publicar
 
+## 3.2.5
+
 - **Corrección**: un error de sintaxis en `sensor.py` impedía cargar todos los sensores; se corrige y los sensores de panoramas de terceros solo se crean si existe su coordinador. Se quita el limpiador de entidades retiradas de la 3.2.3, que habría borrado entidades nuevas con ese nombre.
 - **Nueva dirección del repositorio**: `github.com/jlfernandezo/navaja-chilena-HA`. La integración lee el calendario de descuentos en bencina y se identifica con la dirección nueva (la antigua solo funciona por redirección). Si agregaste el repositorio personalizado en HACS con la dirección antigua, conviene cambiarla.
 
