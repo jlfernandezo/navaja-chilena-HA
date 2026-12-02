@@ -562,7 +562,7 @@ def test_validity_end_discards_expired():
 # ------------------------------------------- Descuentos en bencina (calendario)
 
 def _calendar():
-    return api.parse_fuel_discounts(json.loads((Path(__file__).parents[1] / "data/bencina.json").read_text()))
+    return api.parse_fuel_discounts(json.loads((Path(__file__).parent / "fixtures/bencina_2026-11.json").read_text()))
 
 
 def test_fuel_discount_calendar_file_is_valid():
@@ -598,7 +598,7 @@ def test_bencina_validator_rejects_implausible_data():
     spec = importlib.util.spec_from_file_location("validar", Path(__file__).parents[1] / "data/validar.py")
     v = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(v)
-    good = json.loads((Path(__file__).parents[1] / "data/bencina.json").read_text())
+    good = json.loads((Path(__file__).parent / "fixtures/bencina_2026-11.json").read_text())
     assert v.validar(good) == []
     bad = json.loads(json.dumps(good))
     bad["descuentos"][0].update({"ahorro_clp_litro": 5000, "tarjeta": "inventada", "fuente": "http://x"})
@@ -871,3 +871,16 @@ def test_body_snippet_drops_html_and_describes_binary_content():
 
 def test_user_agent_is_ascii_and_identifies_the_project():
     assert api.HEADERS["User-Agent"].isascii() and "NavajaChilena" in api.HEADERS["User-Agent"] and "github.com/Ctuna89/navaja-chilena-HA" in api.HEADERS["User-Agent"]
+
+
+def test_live_bencina_calendar_is_well_formed():
+    """El calendario real del repositorio (data/bencina.json) cumple el formato, sea del mes que sea.
+
+    Los demás tests usan una copia fija (fixtures/bencina_2026-11.json) para no depender del mes en curso."""
+    import importlib.util
+    root = Path(__file__).parents[1]
+    spec = importlib.util.spec_from_file_location("validar", root / "data/validar.py")
+    validar = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(validar)
+    data = json.loads((root / "data/bencina.json").read_text(encoding="utf-8"))
+    assert validar.validar(data) == []
